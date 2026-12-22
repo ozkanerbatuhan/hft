@@ -143,3 +143,8 @@ this one, so the firmware can be rebuilt without running Vivado.
 
 Citation details will be added once the paper is published. Until then, please
 reference this repository directly.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Files that Vivado generates (`.xci`, `.bd`, `.xsa`, `reports/`)
+configure or contain AMD IP, which stays under the AMD license terms.
